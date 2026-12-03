@@ -1,0 +1,6 @@
+# Chặn chạy file PHP trong thư mục ảnh
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+Require all denied
+</FilesMatch>
+Options -ExecCGI -Indexes
+php_flag engine off

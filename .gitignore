@@ -1,0 +1,6 @@
+config.php
+.env
+*.sql
+*.log
+vendor/
+node_modules/
